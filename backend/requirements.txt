@@ -1,0 +1,14 @@
+
+fastapi
+uvicorn[standard]
+kokoro>=0.9.4
+soundfile
+numpy
+python-multipart
+
+fastapi
+uvicorn[standard]
+kokoro>=0.9.4
+soundfile
+numpy
+python-multipart
